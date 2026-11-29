@@ -18,6 +18,7 @@ Curated links for CCAF prep. Check dates — exam content evolves.
 | **CyberSkill mock** | https://ccaf.cyberskill.world/ | Closest to the real exam; free; aim for 900+ |
 | **Certification Guide site** | https://claudecertificationguide.com/ | Expanded domain examples + short mock |
 | ccaf.ai practice | https://ccaf.ai/practice/start | Additional practice |
+| **AICertExams** | https://aicertexams.com/claude-certification | Independent prep platform; free 20-question timed diagnostic mock (no sign-up required) |
 
 ## Community write-ups (helpful for study path)
 
